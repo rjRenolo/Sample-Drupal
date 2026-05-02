@@ -9,6 +9,7 @@ dependencies:
     - field.field.node.article.field_featured_article
     - field.field.node.article.field_image
     - field.field.node.article.field_reading_time
+    - field.field.node.article.field_subtitle
     - field.field.node.article.field_tags
     - image.style.medium
     - node.type.article
@@ -57,3 +58,4 @@ hidden:
   comment: true
   field_featured_article: true
   field_reading_time: true
+  field_subtitle: true

@@ -8,6 +8,7 @@ dependencies:
     - field.field.node.article.field_featured_article
     - field.field.node.article.field_image
     - field.field.node.article.field_reading_time
+    - field.field.node.article.field_subtitle
     - field.field.node.article.field_tags
     - image.style.thumbnail
     - node.type.article
@@ -65,6 +66,14 @@ content:
     weight: 122
     region: content
     settings:
+      placeholder: ''
+    third_party_settings: {  }
+  field_subtitle:
+    type: string_textfield
+    weight: 123
+    region: content
+    settings:
+      size: 60
       placeholder: ''
     third_party_settings: {  }
   field_tags:
