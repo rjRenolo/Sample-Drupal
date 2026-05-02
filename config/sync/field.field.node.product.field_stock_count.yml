@@ -1,0 +1,23 @@
+uuid: 7b3701f5-3bf2-4807-8006-717b98638a2b
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_stock_count
+    - node.type.product
+id: node.product.field_stock_count
+field_name: field_stock_count
+entity_type: node
+bundle: product
+label: 'Stock Count'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  min: 0
+  max: null
+  prefix: ''
+  suffix: ''
+field_type: integer

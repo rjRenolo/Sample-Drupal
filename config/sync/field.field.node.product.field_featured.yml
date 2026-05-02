@@ -1,0 +1,21 @@
+uuid: 8e04db7a-b90f-40cf-b9ab-29b19e0835e5
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_featured
+    - node.type.product
+id: node.product.field_featured
+field_name: field_featured
+entity_type: node
+bundle: product
+label: Featured
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  on_label: 'Featured product'
+  off_label: 'Not featured'
+field_type: boolean
