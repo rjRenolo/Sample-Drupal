@@ -1,0 +1,26 @@
+<?php
+
+function my_first_module_node_presave($node)
+{
+  \Drupal::messenger()->addStatus(
+    'Hook is working! ' . $node->getTitle()
+  );
+
+  \Drupal::logger('my_first_module')->debug('Node is being saved: ' . $node->getTitle());
+
+  if ($node->bundle() !== 'article') 
+  {
+    return;
+  }
+
+  if (!$node->hasField('field_reading_time')) 
+  {
+    return;
+  }
+  
+  $body = $node->get('body')->value ?? '';
+  $words = str_word_count(strip_tags($body));
+  $reading_time = max(1, (int) round($words / 200));
+  \Drupal::messenger()->addStatus('Estimated reading time: ' . $reading_time . ' minute(s).');
+  $node->set('field_reading_time', $reading_time);
+}

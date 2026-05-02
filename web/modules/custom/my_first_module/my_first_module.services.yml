@@ -1,0 +1,4 @@
+services:
+  my_first_module.node_helper:
+    class: Drupal\my_first_module\NodeHelper
+    arguments: ['@entity_type.manager']
